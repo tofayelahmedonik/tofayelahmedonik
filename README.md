@@ -19,6 +19,7 @@ I work on federated learning, zero-trust AI, and fraud detection: how banks can 
 ## Service
 
 - 25 peer reviews across 7 IEEE conferences, 1 pending.
+-  Judge, Final Round, AI Nexus Hackathon 2026, Chandigarh University (450+ teams).
 - Editorial Advisory Board, IGI Global, "Edge Computing for Next-Generation Smart Cities".
 
 ## Find me
