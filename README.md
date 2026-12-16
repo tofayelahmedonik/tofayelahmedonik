@@ -18,7 +18,7 @@ I work on federated learning, zero-trust AI, and fraud detection: how banks can 
 
 ## Service
 
-- 24 peer reviews across 6 IEEE conferences, 0 pending.
+- 25 peer reviews across 7 IEEE conferences, 1 pending.
 - Editorial Advisory Board, IGI Global, "Edge Computing for Next-Generation Smart Cities".
 
 ## Find me
